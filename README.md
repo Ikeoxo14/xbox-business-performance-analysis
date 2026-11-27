@@ -2,6 +2,10 @@
 
 **Author: Ikechukwu Ralph Okoroafor**
 
+## Interactive Dashboard
+
+[View the live Xbox dashboard in Power BI](https://app.powerbi.com/view?r=eyJrIjoiZThjYzJmOWEtNWU1Mi00MGY5LThjNDItNGRmMWRlNTY1YTU4IiwidCI6ImY2YjZkZDViLWYwMmYtNDQxYS05OWEwLTE2MmFjNTA2MGJkMiIsImMiOjZ9)
+
 An independent portfolio project analyzing Microsoft Gaming performance from FY2022 through FY2026 using Excel, Power BI, and DAX.
 
 The analysis examines gaming revenue trends, Xbox hardware and content/services growth, and gaming's contribution to Microsoft's total revenue.
